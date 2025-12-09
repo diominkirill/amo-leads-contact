@@ -18,18 +18,19 @@
 ---
 
 ## 📦 Структура проекта
-/man
+```markdown
+/amo
 ├── Dockerfile
 ├── docker-compose.yml
 ├── www/
-	├── amo/
-		├── index.php
-		├── submit.php
-		├── style.css
-		├── vendor/ 
-		├── src/
-├── README.md
-
+│ └── amo/
+│ ├── index.php
+│ ├── submit.php
+│ ├── style.css
+│ ├── vendor/
+│ └── src/
+└── README.md
+```
 
 ---
 
