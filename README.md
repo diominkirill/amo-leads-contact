@@ -37,12 +37,12 @@
 ## 🔧 Переменные окружения
 
 Проект использует четыре переменные окружения, которые передаются в PHP через Apache:
-
+```markdown
 AMO_ACCESS_TOKEN	Long-lived Access Token amoCRM 
 AMO_REDIRECT_URI	Redirect URI, нужный для API amoCRM 
 AMO_DOMAIN_URI		URI вашей amoCRM для примера "test.amocrm.ru" 
 AMO_FIELD_ID		ID кастомного поля Checkbox (необходимо предварительно создать в Контактах)
-
+```
 ---
 
 ## 🐳 Запуск через Docker Сompose
