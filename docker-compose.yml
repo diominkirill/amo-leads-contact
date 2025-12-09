@@ -1,0 +1,15 @@
+    version: '2'
+    services:
+      amo:
+        build: .
+        volumes:
+          - ./www/amo:/var/www/html/
+        environment:
+          AMO_ACCESS_TOKEN: "ВАШ_ДЛИТЕЛЬНЫЙ_ТОКЕН" 
+          AMO_REDIRECT_URI: "https://localhost"
+          AMO_DOMAIN_URI: "ВАШ_ДОМЕН.amocrm.ru" 
+          AMO_FIELD_ID: ID
+        ports:
+          - 8884:80
+
+
